@@ -1,0 +1,29 @@
+{
+  "name": "HeartLife",
+  "url": "https://HeartLife.net",
+  "language": "de",
+  "type": "game-server",
+  "description": "Deutschsprachiger Minecraft-PvP-Server mit permadeath, Life Saver, Todes-Strukturen, Kopf-Trophäen und Wiederbelebungs-Ritual.",
+  "services": [
+    {
+      "name": "PvP-Spielbetrieb",
+      "description": "Permanenter Minecraft-PvP-Server: Jeder Spieler hat begrenzte Leben; der seltene Life-Saver-Gegenstand verhindert einmalig den endgültigen Tod. Kills, Tode und Wiederbelebungen werden automatisch erfasst.",
+      "url": "https://HeartLife.net/"
+    },
+    {
+      "name": "Wiederbelebungs-Ritual",
+      "description": "Gefallene Spieler hinterlassen eine Todes-Struktur mit ihrem Kopf als Trophäe. Mitspieler können über diesen Kopf und einen speziellen Mechanismus den Gefallenen wiederbeleben.",
+      "url": "https://HeartLife.net/"
+    }
+  ],
+  "developer": {
+    "name": "NeoFoxi",
+    "url": "https://neofoxi.net"
+  },
+  "contact": {
+    "general": "neofoxi@HeartLife.net",
+    "technical": "m@neofoxi.net",
+    "community": "https://discord.gg/mecpBBXd4"
+  },
+  "dateModified": "2026-10-09"
+}

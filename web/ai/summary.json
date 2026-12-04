@@ -1,0 +1,21 @@
+{
+  "name": "HeartLife",
+  "url": "https://HeartLife.net",
+  "language": "de",
+  "description": "HeartLife ist ein deutschsprachiger Minecraft-PvP-Server mit permadeath-Mechaniken: Der seltene Life-Saver-Gegenstand rettet das letzte Leben, beim Tod ohne Life Saver hinterlässt der Spieler eine Todes-Struktur mit seinem Kopf als Trophäe, und Mitspieler können Gefallene durch ein Wiederbelebungs-Ritual zurück ins Spiel holen.",
+  "summary": "PvP-Minecraft-Server mit offenem Regelwerk. Jeder Kampf kann das letzte Leben kosten; Community und Server-Zugang laufen über den Discord-Server. Betreiber ist NeoFoxi.",
+  "dateModified": "2026-10-09",
+  "developer": {
+    "name": "NeoFoxi",
+    "url": "https://neofoxi.net"
+  },
+  "pages": [
+    { "url": "https://HeartLife.net/", "title": "Server-Übersicht und Features" }
+  ],
+  "contact": {
+    "general": "neofoxi@HeartLife.net",
+    "technical": "m@neofoxi.net",
+    "security": "https://HeartLife.net/security.txt",
+    "community": "https://discord.gg/mecpBBXd4"
+  }
+}

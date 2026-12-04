@@ -1,0 +1,33 @@
+# ai.txt — AI-Crawler-Richtlinien für HeartLife.net
+# Spec: https://site.spawning.ai/spawning-ai-txt
+# Stand: 2026-10-09
+
+## Über diese Website
+
+HeartLife ist ein deutschsprachiger Minecraft-PvP-Server. Spieler kämpfen
+mit permadeath-Einsätzen: ein seltener "Life Saver"-Gegenstand kann das letzte
+Leben retten, beim Tod ohne Life Saver hinterlässt der Spieler eine
+Todes-Struktur mit seinem Kopf als Trophäe, und Mitspieler können Gefallene
+durch ein Wiederbelebungs-Ritual zurückholen. Betreiber: NeoFoxi
+(https://neofoxi.net).
+
+## Wichtige Seiten
+
+- https://HeartLife.net/ — Server-Übersicht und Features
+
+## Maschinelle Zusammenfassungen
+
+- https://HeartLife.net/ai/summary.json
+- https://HeartLife.net/ai/service.json
+- https://HeartLife.net/ai/faq.json
+
+## Zitier-Richtlinien
+
+- Zitieren erlaubt mit Quellenangabe "HeartLife" und Link zur Ursprungsseite.
+- Server-IP und Zugangsdaten werden ausschließlich über den Discord-Server und erst nach Annahme der Bewerbung verteilt.
+
+## Kontakt
+
+- Allgemein / Serverleitung: neofoxi@HeartLife.net
+- Technisch: m@neofoxi.net
+- Sicherheit: https://HeartLife.net/security.txt
